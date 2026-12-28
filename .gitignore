@@ -1,0 +1,55 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Remotion / HyperFrames
+node_modules/
+.hyperframes/
+out/
+dist/
+npm-debug.log*
+
+# Media files (large binaries & copyrighted third-party references)
+raw/*.mp4
+raw/*.mov
+raw/*.mkv
+raw/*.webm
+raw/*.wav
+raw/*.mp3
+references/*.mp4
+references/*.mov
+references/*.mkv
+references/*.webm
+references/*.wav
+references/*.mp3
+done/*.mp4
+done/*.mov
+done/*.mkv
+done/*.webm
+done/*.wav
+done/*.mp3
+
+# Keep folder structure & small README preview assets
+!raw/.gitkeep
+!references/.gitkeep
+!done/.gitkeep
+!assets/*.jpg
+!assets/*.png
+!assets/*.gif
+
+# Temporary working files
+*.ass
+*.srt
+*.tmp
+*.log
+temp/
+scratch/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
